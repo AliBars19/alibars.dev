@@ -2,6 +2,11 @@
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "alibars-dev",
   "compatibility_date": "2026-12-14",
+  "workers_dev": true,
+  "routes": [
+    { "pattern": "alibars.dev", "custom_domain": true },
+    { "pattern": "www.alibars.dev", "custom_domain": true }
+  ],
   "assets": {
     "directory": "./out",
     "not_found_handling": "404-page"
